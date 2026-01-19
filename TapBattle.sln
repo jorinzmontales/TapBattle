@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TapBattle", "TapBattle\TapBattle.csproj", "{CA4CD05B-93A3-42D0-B5FD-D31A9F6CF6A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TapBattleContent", "TapBattleContent\TapBattleContent.csproj", "{FBDD51AE-1329-4F13-A53F-14BC725B7716}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CA4CD05B-93A3-42D0-B5FD-D31A9F6CF6A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA4CD05B-93A3-42D0-B5FD-D31A9F6CF6A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA4CD05B-93A3-42D0-B5FD-D31A9F6CF6A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA4CD05B-93A3-42D0-B5FD-D31A9F6CF6A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FBDD51AE-1329-4F13-A53F-14BC725B7716}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBDD51AE-1329-4F13-A53F-14BC725B7716}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBDD51AE-1329-4F13-A53F-14BC725B7716}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBDD51AE-1329-4F13-A53F-14BC725B7716}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {923DB862-5514-4723-B7D5-4A43298D39C5}
+	EndGlobalSection
+EndGlobal
